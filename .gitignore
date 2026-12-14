@@ -1,0 +1,38 @@
+
+# Entornos virtuales
+.venv/
+.venv-airflow/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Seguridad
+*.pem
+*.key
+id_rsa
+id_ed25519
+*.ppk
+.env
+.env.*
+!.env.example
+.aws/
+credentials
+
+# Airflow local
+.airflow-local/
+airflow.db
+airflow.cfg
+logs/
+
+# Archivos auxiliares
+*:Zone.Identifier
+*.zip
+*.log
+.DS_Store
+Thumbs.db

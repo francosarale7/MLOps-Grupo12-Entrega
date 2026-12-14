@@ -1,0 +1,4 @@
+**
+!Dockerfile
+!requirements-docker.lock.txt
+!main.py
